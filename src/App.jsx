@@ -9,6 +9,7 @@ import Dbms from './components/Dbms.jsx';
 import Cn from './components/Cn.jsx';
 import Lectures from './pages/Lectures.jsx';
 import Notes from './pages/Notes.jsx';
+import Login from './pages/Login.jsx';
 
 const App = () => {
 
@@ -29,6 +30,7 @@ const App = () => {
              <Route path="/Computer_network" element={<Cn/>} /> 
              <Route path="/lecture" element={<Lectures/>} /> 
              <Route path="/notes" element={<Notes/>} /> 
+             <Route path="/login" element={<Login/>} /> 
 
           </Routes>
         </main>
